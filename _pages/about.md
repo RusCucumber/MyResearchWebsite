@@ -19,7 +19,7 @@ _**Ph.D. Student, Carnegie Mellon University, United States**_
 
 2018-2019: Student Exchange Program, St. Petersburg State University, Russia
 
-2017-2022: _**B.A. in Liberal Arts**, Waseda University, Japan_
+2017-2021: _**B.A. in International Liberal Studies**, Waseda University, Japan_
 
 ## Research
 
@@ -29,6 +29,8 @@ In addition, I am interested in advancing research methodologies in SLA using st
 
 ## Selected Publication
 
+-   **Matsuura, R.**, & Murao, R. (2027). Beyond single words and fixed phrases: Developing a verb–construction analysis tool and frequency lists. *Research Methods in Applied Linguistics*, *6*(1), 100402. <https://doi.org/10.1016/j.rmal.2026.100402>
+
 -   **Matsuura, R.**, Suzuki, S., Takizawa, K., Saeki, M., & Matsuyama, Y. (2025). Gauging the Validity of Machine Learning-Based Temporal Feature Annotation to Measure Fluency in Speech Automatically. *Research Methods in Applied Linguistics*, *4*(1), 1-23. <https://doi.org/10.1016/j.rmal.2024.100177>
 
 -   Suzuki, S., Takatsu, H., **Matsuura, R.**, Koyama, M., Saeki, M., & Matsuyama, Y. (2025). Feedforwarding Diagnostic Language Assessment: AI-Driven Weakness Identification and Contextualised Feedback for L2 Speaking. *Language Testing*. <https://doi.org/10.1177/02655322251348725>
@@ -37,7 +39,23 @@ In addition, I am interested in advancing research methodologies in SLA using st
 
 -   Saeki, M., Takatsu, H., Kurata, F., Suzuki, S., Eguchi, M., **Matsuura, R.**, Takizawa, K., Yoshikawa, S., & Matsuyama, Y. (2024). InteLLA: Intelligent Language Learning Assistant for Assessing Language Proficiency Through Interviews and Roleplays. Proc. of SIGDIAL 2024, 385-399. <https://aclanthology.org/2024.sigdial-1.34/>
 
--   Takatsu, H., Suzuki, S**.**, Eguchi, M., **Matsuura, R.**, Saeki, M., & Matsuyama, Y. (in press, 2026). Gnowsis: Multimodal multitask learning for oral proficiency assessments. *Computer Speech & Language*. [https://www.sciencedirect.com/science/article/pii/S0885230825000853](https://www.sciencedirect.com/science/article/pii/S0885230825000853?via%3Dihub)
+## Teaching Experience
+
+-   January 2027 – April 2027: ***Instructor***, Department of Languages, Cultures and Applied Linguistics, Carnegie Mellon University, United States
+
+    -   Introduction to Japanese, Section A (82173A)
+
+-   August 2026 – December 2026: ***Instructor***, Department of Languages, Cultures and Applied Linguistics, Carnegie Mellon University, United States
+
+    -   Elementary Japanese, Section A (82171A)
+
+-   January 2026 – April 2026: ***Instructor***, Department of Languages, Cultures and Applied Linguistics, Carnegie Mellon University, United States
+
+    -   Introduction to Japanese, Section B (82173B)
+
+-   August 2025 – December 2025: ***Instructor***, Department of Languages, Cultures and Applied Linguistics, Carnegie Mellon University, United States
+
+    -   Elementary Japanese, Section A (82171A)
 
 ## Scholarship
 
