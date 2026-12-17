@@ -6,5 +6,5 @@ permalink: /publications/2025-12-01-emonews-a-spoken-dialogue-system-for-express
 date: 2025-12-01
 venue: 'Proc. of SigDIAL 2025'
 citation: '<b>Matsuura, R.</b>, Bharadwaj, S., Liu, J., & Govindarajan, D. K. (2025). EmoNews: A Spoken Dialogue System for Expressive News Conversations. <i>Proc. of SigDIAL 2025.</i>'
-paperurl: 'https://arxiv.org/abs/2506.13894'
+paperurl: 'https://aclanthology.org/2025.sigdial-1.27/'
 ---
